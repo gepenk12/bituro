@@ -1,0 +1,9 @@
+{
+  "client_id": "https://raw.githubusercontent.com/gepenk12/bituro/master/gearset-mcp-client.json",
+  "client_name": "Bugcrowd Research MCP Client (nur​arifin70c469)",
+  "redirect_uris": ["http://127.0.0.1:8765/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp offline_access"
+}
